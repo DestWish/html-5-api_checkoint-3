@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>IndexedDB Table</title>
+  <style>
+    .action {
+      color: blue;
+      cursor: pointer;
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h3>Добавить запись</h3>
+<input id="keyInput" placeholder="Ключ">
+<input id="valueInput" placeholder="Значение">
+<button onclick="saveItem()">Сохранить</button>
+
+<br><br>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Ключ</th>
+      <th>Значение</th>
+      <th>Изменить</th>
+      <th>Удалить</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
